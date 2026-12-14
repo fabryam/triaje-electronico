@@ -37,6 +37,4 @@ Limitaciones y mejoras futuras:
 - Ampliar los criterios de evaluación incorporando síntomas clínicos.
 - Validar los criterios de clasificación con asesoría de profesionales de salud.
 
-Autor: Fabricio Yamunaqué Córdova
-Universidad Peruana de Ciencias Aplicadas (UPC)
-Ciclo 2026-II
+Autor: Fabricio Yamunaqué Córdova | Universidad Peruana de Ciencias Aplicadas (UPC) | Ciclo 2026-II
