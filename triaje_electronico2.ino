@@ -1,4 +1,4 @@
-// TRIAJE ELECTRONICO (version simple) - Arduino Uno
+// TRIAJE ELECTRONICO - Arduino Uno
 // Botones: SUBIR (A0), BAJAR (A1), OK / Nuevo paciente (A2)  -> cada uno a GND
 
 #include <LiquidCrystal.h>
